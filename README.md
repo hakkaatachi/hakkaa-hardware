@@ -3,8 +3,8 @@
 
 # ハッカー (Hakkā) – An Introduction to SMT Soldering and Microcontroller Programming
 
-![board front](doc/board-front.png)
-![board back](doc/board-back.png)
+![board front](docs/board-front.png)
+![board back](docs/board-back.png)
 
 ## What is the Hakkaa Board?
 
