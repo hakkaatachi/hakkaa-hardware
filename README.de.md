@@ -3,8 +3,8 @@
 
 # ハッカー (Hakkā) – Einführung in SMT-Löten und Mikrocontroller-Programmierung
 
-![board front](docs/board-front.png)
-![board back](docs/board-back.png)
+![board front](docs/images/hakkaa_top.png)
+![board back](docs/images/hakkaa_bottom_unpobulated.png)
 
 ## Was ist das Hakkaa Board?
 
