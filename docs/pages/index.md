@@ -45,6 +45,8 @@ high current demand.
 Stabilizes the supply voltage and serves as a short-term energy source during moments of
 high current demand.
 
+Note: the C1 and C2 can be switched around, they are in parallel and so their order doesn't matter.
+
 ![C2](assets/C2.png)
 
 ---
@@ -66,6 +68,10 @@ Like all diodes, LEDs only allow current to flow in one direction and must there
 installed with the correct polarity.
 
 ![LED Polarity](assets/polarity.png)  
+
+Note: If you are at 39C3 the side with the shorter gap should be to the right hand side.
+      You can test this with a multimeter to ensure red (vcc) on the right and black (ground)
+      on the left lights up the LED.
 
 The PCB has a white marking indicating where the larger metal pad of the LED must be placed.
 On this board, the LEDs are mounted **upside down**, which makes soldering slightly more
