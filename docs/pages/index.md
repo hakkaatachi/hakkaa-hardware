@@ -45,6 +45,8 @@ high current demand.
 Stabilizes the supply voltage and serves as a short-term energy source during moments of
 high current demand.
 
+Note: the C1 and C2 can be switched around, they are in parallel and so their order doesn't matter.
+
 ![C2](assets/C2.png)
 
 ---
